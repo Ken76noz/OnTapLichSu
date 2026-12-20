@@ -1,0 +1,6 @@
+- Công việc: Tạo web quiz game từ file đề cương trắc nghiệm bao gồm trắc nghiệm 4 đáp án và trắc nghiệm đúng sai
+- Yêu cầu: quiz bao gồm đủ các chức năng như check tính đúng sai của đáp án khi người dùng chọn và xác nhận chọn, Sau khi xong đối với các câu sai hệ thống sẽ ghi lại và đưa ra 1 phần riêng ôn tập các câu sai, hãy chia ra làm các mục có thể tương tác kiểu option chứ không phải bắt buộc lần lượt. 
+- Mục đích: dễ đọc, dễ hiểu làm nhanh tiện lợi và dễ học thuộc.
+- Yêu cầu thêm: Do file chỉ có đáp án chay nên nếu được hãy đưa thêm phần giải thích ngắn gọn cho các đáp án kể cả sai hay đúng, nếu chọn xong đáp án nào thì sẽ biết được giải thích của đáp án đó.
+- Thiết kế: Dễ nhìn, tông màu phù hợp, design dạng quiz hoặc bài kiểm tra nhiều câu thoải mái làm, không có thời gian.
+- Quy ước đáp án trong file gốc: Lựa chọn của trắc nghiệm đúng/sai là đúng sẽ được highlight còn sai thì sẽ không tô gì.
