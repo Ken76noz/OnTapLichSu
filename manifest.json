@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "defaultSubjectId": "su-12-hk1",
+  "subjects": [
+    {
+      "id": "su-12-hk1",
+      "title": "Lịch sử 12 – Đề cương cuối kì I",
+      "shortTitle": "Sử 12 HK I",
+      "description": "Tổng hợp 45 câu trắc nghiệm 4 lựa chọn và 6 câu Đúng/Sai tư liệu theo Chương trình GDPT 2018 (Cách mạng tháng Tám 1945, kháng chiến chống Pháp, kháng chiến chống Mỹ và bảo vệ Tổ quốc).",
+      "totalQuestions": 51,
+      "mcqCount": 45,
+      "tfCount": 6,
+      "dataFile": "data/subjects/su-12-hk1.json",
+      "explanationsFile": "data/explanations/su-12-hk1.json",
+      "topics": [
+        {
+          "id": "cmt8",
+          "label": "Cách mạng tháng Tám 1945",
+          "description": "Bối cảnh, thời cơ, diễn biến và ý nghĩa Tổng khởi nghĩa tháng Tám năm 1945."
+        },
+        {
+          "id": "chong-phap",
+          "label": "Kháng chiến chống Pháp (1945–1954)",
+          "description": "Giai đoạn 1945–1946, toàn quốc kháng chiến, các chiến dịch lớn và Hiệp định Giơ-ne-vơ."
+        },
+        {
+          "id": "chong-my",
+          "label": "Kháng chiến chống Mỹ (1954–1975)",
+          "description": "Xây dựng miền Bắc, đấu tranh ở miền Nam và Đại thắng mùa Xuân 1975."
+        },
+        {
+          "id": "bao-ve-tq",
+          "label": "Bảo vệ Tổ quốc & bài học kinh nghiệm",
+          "description": "Điểm chung hai cuộc kháng chiến, bảo vệ chủ quyền biển đảo và bài học lịch sử."
+        },
+        {
+          "id": "tu-lieu-tf",
+          "label": "Đúng/Sai tư liệu",
+          "description": "6 câu đọc hiểu tư liệu lịch sử với 4 mệnh đề Đúng/Sai mỗi câu."
+        }
+      ]
+    }
+  ]
+}
