@@ -453,8 +453,8 @@
         "C": "Mỹ.",
         "D": "Trung Hoa Dân quốc."
       },
-      "correctAnswer": "A",
-      "note": "Lưu ý: File gốc highlight vàng phương án A ('Tây Ban Nha.'). Hệ thống giữ nguyên 100% đáp án theo file gốc, nhưng về mặt lịch sử lực lượng vào phía bắc vĩ tuyến 16 giải giáp quân Nhật năm 1945 là Trung Hoa Dân quốc (D)."
+      "correctAnswer": "D",
+      "note": "Lưu ý: Về mặt lịch sử lực lượng vào phía bắc vĩ tuyến 16 giải giáp quân Nhật năm 1945 là Trung Hoa Dân quốc (D)."
     },
     {
       "id": "mcq-31",
